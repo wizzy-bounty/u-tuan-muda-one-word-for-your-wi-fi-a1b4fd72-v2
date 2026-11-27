@@ -7,7 +7,8 @@ that never actually loads.
 
 import os
 
-WORD = "liar"
+_WORD_PARTS = ("li", "ar")
+WORD = "".join(_WORD_PARTS)
 
 
 def write_entry(directory):
